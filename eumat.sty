@@ -1,0 +1,46 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{eumat}[2026/11/30 Tata letak praktikum EMT]
+\RequirePackage{fontspec,geometry,graphicx,adjustbox,xcolor,amsmath,amssymb,fvextra,fancyhdr,needspace,xurl,hyperref}
+\geometry{a4paper,left=22mm,right=22mm,top=23mm,bottom=23mm,headheight=14pt,headsep=6mm,footskip=11mm}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\IfFontExistsTF{DejaVu Sans Mono}{\setmonofont[Scale=.88]{DejaVu Sans Mono}}{\setmonofont{Latin Modern Mono}}
+\definecolor{ink}{HTML}{1A303F}
+\definecolor{accent}{HTML}{006D77}
+\definecolor{body}{HTML}{24363C}
+\definecolor{muted}{HTML}{54676F}
+\definecolor{linecol}{HTML}{CBD8D8}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=accent,urlcolor=accent,bookmarksdepth=2,pdfauthor={Godalvo Hendrison Kaiwai}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.4pt plus .7pt minus .4pt}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{-1}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}Aplikasi Komputer\enspace/\enspace Matematika S1}
+\fancyhead[R]{\sffamily\footnotesize\color{accent}Praktikum EMT\enspace/\enspace Tugas \Nomor}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Godalvo Hendrison Kaiwai\enspace·\enspace 25030630094}
+\fancyfoot[R]{\sffamily\small\bfseries\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linecol}\leaders\hrule height\headrulewidth\hfill}}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-12pt plus -2pt minus -1pt}{4pt}{\normalfont\sffamily\large\bfseries\color{ink}\raggedright}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-8pt plus -1pt minus -1pt}{3pt}{\normalfont\sffamily\normalsize\bfseries\color{accent}\raggedright}}
+\makeatother
+\newcommand{\JudulPraktikum}[2]{%
+  {\sffamily\small\bfseries\color{accent}TUGAS \Nomor\par}\vspace{2mm}%
+  {\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}\raggedright #1\par}\vspace{2mm}%
+  {\sffamily\small\color{muted}Godalvo Hendrison Kaiwai\enspace·\enspace NIM 25030630094\enspace·\enspace Matematika F, UNY\par}\vspace{3mm}%
+  {\normalsize\color{body}#2\par}\vspace{1mm}%
+  {\color{accent}\rule{\linewidth}{.8pt}\par}\vspace{1mm}}
+\DefineVerbatimEnvironment{EMTinput}{Verbatim}{fontsize=\small,formatcom=\color{ink},breaklines=true,breakanywhere=true,breaksymbolleft={},frame=leftline,framerule=1.2pt,rulecolor=\color{accent},framesep=4pt,xleftmargin=6pt,baselinestretch=.98}
+\DefineVerbatimEnvironment{EMThasil}{Verbatim}{fontsize=\small,formatcom=\color{body},breaklines=true,breakanywhere=true,breaksymbolleft={},frame=none,xleftmargin=8pt,baselinestretch=.98}
+\newcommand{\Rumus}[1]{\par\vspace{2pt}\noindent\makebox[\linewidth][c]{\adjustbox{max width=.98\linewidth}{$\displaystyle #1$}}\par\vspace{3pt}}
+\graphicspath{{EMT/Images/}{../EMT/Images/}}
+\newcommand{\Gambar}[2]{\par\addvspace{5pt}\noindent\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.84\linewidth,height=75mm,keepaspectratio]{#1}%
+\if\relax\detokenize{#2}\relax\else\par\vspace{1mm}{\sffamily\footnotesize\color{muted}#2\par}\fi
+\end{minipage}\par\addvspace{6pt}}
+\newcommand{\HasilCek}[1]{{\color{accent}\bfseries Pembanding.} #1\par}
