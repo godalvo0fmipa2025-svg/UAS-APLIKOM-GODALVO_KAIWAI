@@ -19,7 +19,7 @@ Repositori ini menghimpun tujuh praktikum Euler Math Toolbox (EMT). Setiap baris
 
 ## Membuka berkas
 
-- **Membaca hasil.** Pilih PDF pada tabel. Penanda halaman (*bookmarks*) di pembaca PDF mengarah ke bagian dan contoh latihan.
+- **Membaca hasil.** Pilih PDF pada tabel.
 - **Menjalankan notebook.** Ekstrak seluruh proyek, buka berkas `.en` dari folder `EMT` melalui Euler Math Toolbox, lalu jalankan perintah secara berurutan. Folder `Images` berada tepat di samping berkas notebook. Beberapa latihan memakai Maxima atau POV-Ray.
 - **Mengompilasi LaTeX.** Gunakan XeLaTeX. Dari dalam folder `LaTeX`, jalankan perintah berikut dua kali, dengan nama berkas tugas yang diinginkan. Pertahankan letak `EMT/Images` dan `LaTeX/eumat.sty`.
 
